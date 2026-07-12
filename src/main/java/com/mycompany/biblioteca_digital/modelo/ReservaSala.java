@@ -34,6 +34,7 @@ public class ReservaSala {
         this.horaSalida = null;
         this.estado = "ACTIVA";
     }
+    
 
     public int getIdReserva() { return idReserva; }
     public void setIdReserva(int idReserva) { this.idReserva = idReserva; }

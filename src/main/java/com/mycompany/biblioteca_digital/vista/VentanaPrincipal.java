@@ -164,6 +164,7 @@ private void setdate() {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setMinimumSize(new java.awt.Dimension(1008, 719));
+        getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jPanel1.setBackground(new java.awt.Color(255, 255, 255));
         jPanel1.setPreferredSize(new java.awt.Dimension(1020, 640));
@@ -183,46 +184,27 @@ private void setdate() {
 
         jPanel4.setBackground(new java.awt.Color(0, 51, 102));
         jPanel4.setPreferredSize(new java.awt.Dimension(750, 150));
+        jPanel4.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         etiqueta1.setFont(new java.awt.Font("Segoe UI", 1, 28)); // NOI18N
         etiqueta1.setText("Administracion/Control/Biblioteca");
+        jPanel4.add(etiqueta1, new org.netbeans.lib.awtextra.AbsoluteConstraints(36, 39, 481, 59));
 
         etiqueta2.setFont(new java.awt.Font("Segoe UI", 1, 27)); // NOI18N
         etiqueta2.setText("Hoy es Viernes 23 de Enero del 2026");
+        jPanel4.add(etiqueta2, new org.netbeans.lib.awtextra.AbsoluteConstraints(107, 114, 491, 61));
 
         jSeparator2.setBackground(new java.awt.Color(255, 255, 255));
-
-        javax.swing.GroupLayout jPanel4Layout = new javax.swing.GroupLayout(jPanel4);
-        jPanel4.setLayout(jPanel4Layout);
-        jPanel4Layout.setHorizontalGroup(
-            jPanel4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel4Layout.createSequentialGroup()
-                .addGap(36, 36, 36)
-                .addComponent(etiqueta1, javax.swing.GroupLayout.PREFERRED_SIZE, 481, javax.swing.GroupLayout.PREFERRED_SIZE))
-            .addGroup(jPanel4Layout.createSequentialGroup()
-                .addGap(6, 6, 6)
-                .addComponent(jSeparator2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-            .addGroup(jPanel4Layout.createSequentialGroup()
-                .addGap(107, 107, 107)
-                .addComponent(etiqueta2, javax.swing.GroupLayout.PREFERRED_SIZE, 491, javax.swing.GroupLayout.PREFERRED_SIZE))
-        );
-        jPanel4Layout.setVerticalGroup(
-            jPanel4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel4Layout.createSequentialGroup()
-                .addGap(39, 39, 39)
-                .addComponent(etiqueta1, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(7, 7, 7)
-                .addComponent(jSeparator2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(6, 6, 6)
-                .addComponent(etiqueta2, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE))
-        );
+        jPanel4.add(jSeparator2, new org.netbeans.lib.awtextra.AbsoluteConstraints(6, 105, -1, -1));
 
         jPanel3.setBackground(new java.awt.Color(0, 51, 102));
+        jPanel3.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jSeparator1.setBackground(new java.awt.Color(255, 255, 255));
         jSeparator1.setForeground(new java.awt.Color(255, 255, 255));
         jSeparator1.setAutoscrolls(true);
         jSeparator1.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(255, 255, 255)));
+        jPanel3.add(jSeparator1, new org.netbeans.lib.awtextra.AbsoluteConstraints(38, 188, 210, 12));
 
         boton.setBackground(new java.awt.Color(0, 51, 102));
         boton.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
@@ -235,6 +217,7 @@ private void setdate() {
         boton.setHorizontalTextPosition(javax.swing.SwingConstants.RIGHT);
         boton.setIconTextGap(35);
         boton.addActionListener(this::botonActionPerformed);
+        jPanel3.add(boton, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 220, 290, 67));
 
         boton6.setBackground(new java.awt.Color(0, 51, 102));
         boton6.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
@@ -246,6 +229,8 @@ private void setdate() {
         boton6.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         boton6.setIconTextGap(28);
         boton6.addActionListener(this::boton6ActionPerformed);
+        jPanel3.add(boton6, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 613, 284, 60));
+        boton6.getAccessibleContext().setAccessibleName("Reporte");
 
         boton1.setBackground(new java.awt.Color(0, 51, 102));
         boton1.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
@@ -257,6 +242,7 @@ private void setdate() {
         boton1.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         boton1.setIconTextGap(20);
         boton1.addActionListener(this::boton1ActionPerformed);
+        jPanel3.add(boton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 280, 290, 67));
 
         boton2.setBackground(new java.awt.Color(0, 51, 102));
         boton2.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
@@ -268,6 +254,7 @@ private void setdate() {
         boton2.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         boton2.setIconTextGap(7);
         boton2.addActionListener(this::boton2ActionPerformed);
+        jPanel3.add(boton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 340, 290, 70));
 
         boton3.setBackground(new java.awt.Color(0, 51, 102));
         boton3.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
@@ -279,6 +266,7 @@ private void setdate() {
         boton3.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         boton3.setIconTextGap(25);
         boton3.addActionListener(this::boton3ActionPerformed);
+        jPanel3.add(boton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 410, 290, 67));
 
         boton4.setBackground(new java.awt.Color(0, 51, 102));
         boton4.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
@@ -290,10 +278,12 @@ private void setdate() {
         boton4.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         boton4.setIconTextGap(31);
         boton4.addActionListener(this::boton4ActionPerformed);
+        jPanel3.add(boton4, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 470, 290, 70));
 
         sello.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/sello.png"))); // NOI18N
         sello.setText("1");
         sello.setBorder(new javax.swing.border.MatteBorder(null));
+        jPanel3.add(sello, new org.netbeans.lib.awtextra.AbsoluteConstraints(53, 34, 170, 148));
 
         boton7.setBackground(new java.awt.Color(0, 51, 102));
         boton7.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
@@ -305,6 +295,8 @@ private void setdate() {
         boton7.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         boton7.setIconTextGap(28);
         boton7.addActionListener(this::boton7ActionPerformed);
+        jPanel3.add(boton7, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 546, 284, 61));
+        boton7.getAccessibleContext().setAccessibleName("Salas");
 
         boton8.setBackground(new java.awt.Color(0, 51, 102));
         boton8.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
@@ -316,77 +308,13 @@ private void setdate() {
         boton8.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         boton8.setIconTextGap(28);
         boton8.addActionListener(this::boton8ActionPerformed);
-
-        javax.swing.GroupLayout jPanel3Layout = new javax.swing.GroupLayout(jPanel3);
-        jPanel3.setLayout(jPanel3Layout);
-        jPanel3Layout.setHorizontalGroup(
-            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(boton, javax.swing.GroupLayout.PREFERRED_SIZE, 290, javax.swing.GroupLayout.PREFERRED_SIZE)
-            .addComponent(boton2, javax.swing.GroupLayout.PREFERRED_SIZE, 290, javax.swing.GroupLayout.PREFERRED_SIZE)
-            .addComponent(boton1, javax.swing.GroupLayout.PREFERRED_SIZE, 290, javax.swing.GroupLayout.PREFERRED_SIZE)
-            .addComponent(boton3, javax.swing.GroupLayout.PREFERRED_SIZE, 290, javax.swing.GroupLayout.PREFERRED_SIZE)
-            .addComponent(boton4, javax.swing.GroupLayout.PREFERRED_SIZE, 290, javax.swing.GroupLayout.PREFERRED_SIZE)
-            .addGroup(jPanel3Layout.createSequentialGroup()
-                .addGap(38, 38, 38)
-                .addComponent(jSeparator1, javax.swing.GroupLayout.PREFERRED_SIZE, 210, javax.swing.GroupLayout.PREFERRED_SIZE))
-            .addGroup(jPanel3Layout.createSequentialGroup()
-                .addGap(53, 53, 53)
-                .addComponent(sello, javax.swing.GroupLayout.PREFERRED_SIZE, 170, javax.swing.GroupLayout.PREFERRED_SIZE))
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel3Layout.createSequentialGroup()
-                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(boton7, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 284, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(boton6, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 284, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(boton8, javax.swing.GroupLayout.PREFERRED_SIZE, 284, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addContainerGap())
-        );
-        jPanel3Layout.setVerticalGroup(
-            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel3Layout.createSequentialGroup()
-                .addGap(34, 34, 34)
-                .addComponent(sello, javax.swing.GroupLayout.PREFERRED_SIZE, 148, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jSeparator1, javax.swing.GroupLayout.PREFERRED_SIZE, 12, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(20, 20, 20)
-                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(boton, javax.swing.GroupLayout.PREFERRED_SIZE, 67, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGroup(jPanel3Layout.createSequentialGroup()
-                        .addGap(120, 120, 120)
-                        .addComponent(boton2, javax.swing.GroupLayout.PREFERRED_SIZE, 70, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(jPanel3Layout.createSequentialGroup()
-                        .addGap(60, 60, 60)
-                        .addComponent(boton1, javax.swing.GroupLayout.PREFERRED_SIZE, 67, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(boton3, javax.swing.GroupLayout.PREFERRED_SIZE, 67, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGroup(jPanel3Layout.createSequentialGroup()
-                        .addGap(60, 60, 60)
-                        .addComponent(boton4, javax.swing.GroupLayout.PREFERRED_SIZE, 70, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(boton7, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(boton6, javax.swing.GroupLayout.PREFERRED_SIZE, 60, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(boton8, javax.swing.GroupLayout.PREFERRED_SIZE, 58, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(97, Short.MAX_VALUE))
-        );
-
-        boton6.getAccessibleContext().setAccessibleName("Reporte");
-        boton7.getAccessibleContext().setAccessibleName("Salas");
+        jPanel3.add(boton8, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 679, 284, 58));
 
         etiqueta.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         etiqueta.setText("UNIDAD EDUCATIVA TUMBACO");
 
         ventana.setBackground(new java.awt.Color(255, 255, 255));
-
-        javax.swing.GroupLayout ventanaLayout = new javax.swing.GroupLayout(ventana);
-        ventana.setLayout(ventanaLayout);
-        ventanaLayout.setHorizontalGroup(
-            ventanaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 0, Short.MAX_VALUE)
-        );
-        ventanaLayout.setVerticalGroup(
-            ventanaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 0, Short.MAX_VALUE)
-        );
+        ventana.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -394,7 +322,7 @@ private void setdate() {
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel1Layout.createSequentialGroup()
                 .addGap(291, 291, 291)
-                .addComponent(jPanel4, javax.swing.GroupLayout.DEFAULT_SIZE, 637, Short.MAX_VALUE))
+                .addComponent(jPanel4, javax.swing.GroupLayout.DEFAULT_SIZE, 717, Short.MAX_VALUE))
             .addGroup(jPanel1Layout.createSequentialGroup()
                 .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
@@ -421,19 +349,10 @@ private void setdate() {
                         .addComponent(jPanel4, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(ventana, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-                    .addComponent(jPanel3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
+                    .addComponent(jPanel3, javax.swing.GroupLayout.DEFAULT_SIZE, 834, Short.MAX_VALUE)))
         );
 
-        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
-        getContentPane().setLayout(layout);
-        layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, 1008, Short.MAX_VALUE)
-        );
-        layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jPanel1, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, 840, Short.MAX_VALUE)
-        );
+        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 1008, 840));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents

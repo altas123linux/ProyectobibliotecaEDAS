@@ -16,7 +16,7 @@ public class modem extends javax.swing.JPanel {
     public modem() {
     initComponents();
     txtContraseña.setText("");
-    sello1.setIcon(new javax.swing.ImageIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/sello.png")).getImage().getScaledInstance(120, 170, java.awt.Image.SCALE_SMOOTH)));
+    sello1.setIcon(new javax.swing.ImageIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/sello.png")).getImage().getScaledInstance(147, 195, java.awt.Image.SCALE_SMOOTH)));
 
 // 2. Forzar el centrado horizontal dentro del espacio del Label
     sello1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
@@ -57,10 +57,12 @@ public class modem extends javax.swing.JPanel {
         txtContraseña = new javax.swing.JPasswordField();
 
         vista.setBackground(new java.awt.Color(255, 255, 255));
+        vista.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel1.setFont(new java.awt.Font("Arial Rounded MT Bold", 1, 29)); // NOI18N
         jLabel1.setForeground(new java.awt.Color(0, 51, 102));
         jLabel1.setText("BIBLIOTECA VIRTUAL ");
+        vista.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 60, 340, 40));
 
         btnIniciarSesion.setBackground(new java.awt.Color(153, 0, 51));
         btnIniciarSesion.setFont(new java.awt.Font("Segoe UI Emoji", 1, 14)); // NOI18N
@@ -69,6 +71,7 @@ public class modem extends javax.swing.JPanel {
         btnIniciarSesion.setBorder(null);
         btnIniciarSesion.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         btnIniciarSesion.addActionListener(this::btnIniciarSesionActionPerformed);
+        vista.add(btnIniciarSesion, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 620, 120, 50));
 
         btnRegistrarse.setBackground(new java.awt.Color(153, 0, 51));
         btnRegistrarse.setFont(new java.awt.Font("Segoe UI Emoji", 1, 14)); // NOI18N
@@ -77,12 +80,15 @@ public class modem extends javax.swing.JPanel {
         btnRegistrarse.setBorder(null);
         btnRegistrarse.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         btnRegistrarse.addActionListener(this::btnRegistrarseActionPerformed);
+        vista.add(btnRegistrarse, new org.netbeans.lib.awtextra.AbsoluteConstraints(230, 620, 120, 50));
 
         jLabel2.setFont(new java.awt.Font("STZhongsong", 1, 16)); // NOI18N
         jLabel2.setText("Usuario:");
+        vista.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 330, 120, 40));
 
         jLabel3.setFont(new java.awt.Font("STZhongsong", 1, 16)); // NOI18N
         jLabel3.setText("Contraseña:");
+        vista.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 420, -1, -1));
 
         txtUsuario.setForeground(new java.awt.Color(204, 204, 204));
         txtUsuario.setText("Ingrese su usuario");
@@ -96,111 +102,39 @@ public class modem extends javax.swing.JPanel {
             }
         });
         txtUsuario.addActionListener(this::txtUsuarioActionPerformed);
+        vista.add(txtUsuario, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 360, 290, 40));
 
         jSeparator1.setBackground(new java.awt.Color(153, 0, 51));
         jSeparator1.setForeground(new java.awt.Color(0, 51, 102));
+        vista.add(jSeparator1, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 400, 290, -1));
 
         jSeparator2.setForeground(new java.awt.Color(0, 0, 102));
+        vista.add(jSeparator2, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 474, 290, 20));
 
         sello1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/sello.png"))); // NOI18N
+        vista.add(sello1, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 160, 170, 180));
 
         imagen8.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/icono6.png"))); // NOI18N
+        vista.add(imagen8, new org.netbeans.lib.awtextra.AbsoluteConstraints(220, 510, 110, 90));
 
         imagen7.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/icono5.png"))); // NOI18N
+        vista.add(imagen7, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 510, 100, 90));
 
         jLabel4.setFont(new java.awt.Font("Arial Rounded MT Bold", 1, 28)); // NOI18N
         jLabel4.setForeground(new java.awt.Color(0, 51, 102));
         jLabel4.setText("BIENVENIDO");
+        vista.add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 20, 200, 40));
 
         jLabel5.setFont(new java.awt.Font("Arial Rounded MT Bold", 1, 29)); // NOI18N
         jLabel5.setForeground(new java.awt.Color(0, 51, 102));
         jLabel5.setText("UET");
+        vista.add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 100, 80, -1));
 
         txtContraseña.setText("jPasswordField1");
         txtContraseña.setBorder(null);
         txtContraseña.setCaretPosition(11);
         txtContraseña.setPreferredSize(new java.awt.Dimension(64, 16));
-
-        javax.swing.GroupLayout vistaLayout = new javax.swing.GroupLayout(vista);
-        vista.setLayout(vistaLayout);
-        vistaLayout.setHorizontalGroup(
-            vistaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(vistaLayout.createSequentialGroup()
-                .addGroup(vistaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(vistaLayout.createSequentialGroup()
-                        .addGap(110, 110, 110)
-                        .addComponent(jLabel4, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(vistaLayout.createSequentialGroup()
-                        .addGap(40, 40, 40)
-                        .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 340, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(vistaLayout.createSequentialGroup()
-                        .addGap(170, 170, 170)
-                        .addComponent(jLabel5, javax.swing.GroupLayout.PREFERRED_SIZE, 80, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(vistaLayout.createSequentialGroup()
-                        .addGap(110, 110, 110)
-                        .addComponent(sello1, javax.swing.GroupLayout.PREFERRED_SIZE, 170, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(vistaLayout.createSequentialGroup()
-                        .addGap(70, 70, 70)
-                        .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 120, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(vistaLayout.createSequentialGroup()
-                        .addGap(70, 70, 70)
-                        .addComponent(txtUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, 290, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(vistaLayout.createSequentialGroup()
-                        .addGap(70, 70, 70)
-                        .addComponent(jSeparator1, javax.swing.GroupLayout.PREFERRED_SIZE, 290, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(vistaLayout.createSequentialGroup()
-                        .addGap(70, 70, 70)
-                        .addComponent(jLabel3))
-                    .addGroup(vistaLayout.createSequentialGroup()
-                        .addGap(60, 60, 60)
-                        .addComponent(imagen7, javax.swing.GroupLayout.PREFERRED_SIZE, 100, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(70, 70, 70)
-                        .addComponent(imagen8, javax.swing.GroupLayout.PREFERRED_SIZE, 110, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(vistaLayout.createSequentialGroup()
-                        .addGap(50, 50, 50)
-                        .addComponent(btnIniciarSesion, javax.swing.GroupLayout.PREFERRED_SIZE, 120, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(60, 60, 60)
-                        .addComponent(btnRegistrarse, javax.swing.GroupLayout.PREFERRED_SIZE, 120, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(vistaLayout.createSequentialGroup()
-                        .addGap(70, 70, 70)
-                        .addGroup(vistaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                            .addComponent(txtContraseña, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.PREFERRED_SIZE, 290, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(jSeparator2))
-                        .addGap(20, 20, 20)))
-                .addGap(92, 92, 92))
-        );
-        vistaLayout.setVerticalGroup(
-            vistaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(vistaLayout.createSequentialGroup()
-                .addGap(20, 20, 20)
-                .addComponent(jLabel4, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 0, 0)
-                .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 0, 0)
-                .addComponent(jLabel5)
-                .addGap(15, 15, 15)
-                .addComponent(sello1, javax.swing.GroupLayout.PREFERRED_SIZE, 170, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 0, 0)
-                .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 0, 0)
-                .addComponent(txtUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 0, 0)
-                .addComponent(jSeparator1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(17, 17, 17)
-                .addComponent(jLabel3)
-                .addGap(18, 18, 18)
-                .addComponent(txtContraseña, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jSeparator2, javax.swing.GroupLayout.PREFERRED_SIZE, 11, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(26, 26, 26)
-                .addGroup(vistaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(imagen7, javax.swing.GroupLayout.PREFERRED_SIZE, 90, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(imagen8, javax.swing.GroupLayout.PREFERRED_SIZE, 90, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(20, 20, 20)
-                .addGroup(vistaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(btnIniciarSesion, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnRegistrarse, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)))
-        );
+        vista.add(txtContraseña, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 440, 290, 34));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
@@ -256,21 +190,6 @@ public class modem extends javax.swing.JPanel {
 
     private void btnRegistrarseActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnRegistrarseActionPerformed
     // Obtener el panel padre (VentanaLoading1)
-    java.awt.Container parent = this.getParent();
-    
-    // Buscar el panel de registro (registroU1)
-    for (java.awt.Component comp : parent.getComponents()) {
-        if (comp.getName() != null && comp.getName().equals("registroU1")) {
-            // Ocultar panel de login
-            this.setVisible(false);
-            // Mostrar panel de registro
-            comp.setVisible(true);
-            return;
-        }
-    }
-    
-   
-
         ShowJPanel(new registroU1());
     }//GEN-LAST:event_btnRegistrarseActionPerformed
 
@@ -312,12 +231,13 @@ public class modem extends javax.swing.JPanel {
     // End of variables declaration//GEN-END:variables
 
     private void ShowJPanel(JPanel v1){
-        v1.setSize(420,710);
-        v1.setLocation(0,0);
-        
-        vista.removeAll();
-        vista.add(v1,BorderLayout.CENTER);
-        vista.revalidate();
-        vista.repaint();
-    }
+     v1.setSize(vista.getWidth(), vista.getHeight());
+    v1.setLocation(0, 0);
+    
+    vista.removeAll();
+    vista.add(v1, new org.netbeans.lib.awtextra.AbsoluteConstraints(
+        0, 0, vista.getWidth(), vista.getHeight()));
+    vista.revalidate();
+    vista.repaint();
+}
 }
